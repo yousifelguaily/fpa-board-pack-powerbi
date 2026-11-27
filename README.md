@@ -52,7 +52,6 @@ A 13-page monthly management reporting pack for a multi-segment manpower service
 | File | What it is |
 |---|---|
 | `FPA_Board_Pack.pbix` | The Power BI report. Open it with the free [Power BI Desktop](https://www.microsoft.com/power-bi/desktop). |
-| `FPA_Board_Pack.pdf` | A static PDF export of all pages |
 | `data/` | The synthetic CSV files the report reads |
 
 To refresh the report after downloading: put the `data` folder at `C:\portfolio\fake_data\`, or change the source path under *Transform data → Data source settings*.
