@@ -1,0 +1,8 @@
+﻿Month,Status,Confirmed By,Confirmed On,Item,Reason (you write)
+2026-09-30,Draft,,,B2C utilization,
+2026-09-30,Draft,,,B2B headcount,
+2026-09-30,Draft,,,B2C headcount,
+2026-09-30,Draft,,,B2B receivables,
+2026-10-31,Confirmed,Reviewer A,2026-11-15,B2C headcount,Rate increase on renewed contracts.
+2026-10-31,Confirmed,Reviewer A,2026-11-15,Hourly headcount,Reclassification between sectors after review.
+2026-10-31,Confirmed,Reviewer B,2026-11-15,B2B headcount,Timing of client billing vs budget phasing.
